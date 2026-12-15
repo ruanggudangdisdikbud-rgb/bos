@@ -1,0 +1,6 @@
+{
+  "name": "SIAK BOSP DISDIKBUD ATAM",
+  "description": "Sistem Informasi Akuntansi Keuangan BOSP Dinas Pendidikan dan Kebudayaan Aceh Tamiang untuk pengelolaan RKA, LRA, dan sinkronisasi sekolah SD dan SMP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
